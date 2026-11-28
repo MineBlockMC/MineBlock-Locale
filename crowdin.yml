@@ -1,0 +1,3 @@
+files:
+  - source: /minecraft/zh-Hans.json
+    translation: /minecraft/%locale_with_underscore%.json
